@@ -7,6 +7,7 @@ NODE_ENV=development
 MONGO_URI=mongodb://....
 ```
 
+Note that existing app uses Atlas connection
 
 ## Starting the server
 
